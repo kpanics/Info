@@ -1,4 +1,4 @@
-# 🛠️ kpanics | Minecraft Developer & Technical Artist
+# 🛠️ thekpanics | Minecraft Developer & Technical Artist
 
 ```java
 public static void main(String[] args) {
@@ -17,8 +17,7 @@ public static void main(String[] args) {
 * **Server Backend & Game Design:** Оптимизация серверных сборок, чтение краш-логов, настройка сложной квестовой логики и триггеров (HQM, Better Questing).
 
 ## 📁 Мои Проекты
-* **[Кастомные Тотемы](ссылка_на_репозиторий)** — оптимизация геометрии моделей и изменение масштаба предметов через JSON.
-* **[PvP Ресурспак](ссылка_на_репозиторий)** — комплексное изменение текстур и интерфейса для повышения FPS и эргономики боя.
+* **https://github.com/kpanics/MoneyPlugin** — Плагин на физическую экономику с config.yml
 
 ## 📱 Контакты
 * **Discord:** `thekpanics`
