@@ -1,4 +1,4 @@
-# 🛠️ thekpanics | Minecraft Developer & Technical Artist
+# 🛠️ kpanic | Minecraft Developer & Technical Artist
 
 ```java
 public static void main(String[] args) {
@@ -18,8 +18,8 @@ public static void main(String[] args) {
 * **https://github.com/kpanics/MoneyPlugin** — Плагин на физическую экономику с config.yml
 
 ## 📱 Контакты
-* **Discord:** `thekpanics`
-* **Telegram:** `thekpanics`
+* **Discord:** `thekpanic/thekpan1c`
+* **Telegram:** `thekpanic`
 
 ---
 *If everything works, I probably haven't touched it yet.*
