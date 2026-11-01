@@ -1,0 +1,55 @@
+name: Build Cursed Client
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Install Rust
+      uses: dtolnay/rust-toolchain@stable
+      with:
+        targets: x86_64-pc-windows-msvc
+
+    # Сборка нативного движка (клиент)
+    - name: Build Rust Native (Client)
+      run: |
+        cd Cursed-Recode-main/native
+        cargo build --release
+      shell: bash
+
+    # Сборка лоадера (Rust)
+    - name: Build Rust Loader
+      run: |
+        cd Cursed-Recode-Loader-main
+        cargo build --release
+      shell: bash
+
+    # Сборка Java-части (клиент)
+    - name: Setup Java
+      uses: actions/setup-java@v4
+      with:
+        distribution: 'temurin'
+        java-version: '25'
+
+    - name: Build Java Mod
+      run: |
+        gradle build
+      working-directory: ./Cursed-Recode-main
+      shell: bash
+
+    # Выгрузка артефактов
+    - name: Upload Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: Cursed-Build
+        path: |
+          Cursed-Recode-main/build/libs/*.jar
+          Cursed-Recode-main/native/target/release/*.dll
+          Cursed-Recode-Loader-main/target/release/*.exe
